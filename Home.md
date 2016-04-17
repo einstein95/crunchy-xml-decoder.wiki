@@ -7,16 +7,6 @@ PyCrypto (Available here: http://www.voidspace.org.uk/python/modules.shtml#pycry
 
 
 How I set it up:
-The first thing you'll want to do is login to your CR account using the "_make_cookies.bat" file. 
-Next you will want to edit the "settings.ini" file to set the quality and subtitle language.
-Next rename export to export.bak and make a folder called export.
-Once you have done that you can use "_start.bat" to enter a URL and click enter to start downloading.
+The one thing you have to want to do is start the "crunchy-xml-decoder.bat" or the "crunchy-xml-decoder.py" file. 
 
-If you want to stop the window automatically closing on completion:
-Edit _start.bat in notepad and change the line "ECHO ****** Job completed successfully *****
-	ECHO.
-rem	EXIT
-rem	PAUSE"
-to
-"ECHO ****** Job completed successfully *****
-	PAUSE"
+Let's rip :)
